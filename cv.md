@@ -21,7 +21,7 @@ let myName = "Aleksandr";
 ## WORK EXPERIENCE:
 Разрабатывал сайт-доску обьявлений yslyga.by
 
-## Образование:
+## Education:
 Среднеспециальное + курсы вэб разработчика
 
-## Английский язык: A1
+## English level: A1
